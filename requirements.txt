@@ -1,0 +1,40 @@
+# FastAPI Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# 数据处理
+pandas==2.1.3
+numpy==1.25.2
+
+# 数据库驱动
+# MongoDB
+motor==3.3.2
+pymongo==4.6.0
+
+# MySQL
+aiomysql==0.2.0
+sqlalchemy[asyncio]==2.0.23
+
+# 数据验证
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# HTTP请求
+httpx==0.25.2
+requests==2.31.0
+
+# 日志
+loguru==0.7.2
+
+# 命令行工具
+click==8.1.7
+
+# AData股票数据库
+adata==2.9.0
+
+# 环境变量
+python-dotenv==1.0.0
+
+# 开发工具(可选)
+pytest==7.4.3
+pytest-asyncio==0.21.1
